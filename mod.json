@@ -1,21 +1,12 @@
+
 {
-    "geode": "6.2.0",
-    "gd": { "android": "2.2091" },
-    "id": "pemain.modmenu",
-    "name": "Mod Menu Saya",
-    "version": "v1.6.1",
-    "developer": "Pemain",
-    "description": "Mod menu di layar pause",
-    "settings": {
-        "respawn-delay": {
-            "type": "float", "name": "Respawn delay (detik)",
-            "default": 1.0, "min": 0.0, "max": 3.0,
-            "control": { "slider": true }
-        },
-        "fps-limit": {
-            "type": "int", "name": "Batas FPS",
-            "default": 120, "min": 30, "max": 120,
-            "control": { "slider": true }
-        }
-    }
+    "geode": "6.1.0",
+    "gd": {
+        "android": "2.2091"
+    },
+    "id": "adaptive.bot",
+    "name": "AdaptiveReplayBot",
+    "version": "v1.0.0",
+    "developer": "AdaptiveBot",
+    "description": "Difficulty-based adaptive Geometry Dash bot."
 }
