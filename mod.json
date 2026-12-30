@@ -1,6 +1,6 @@
 
 {
-    "geode": "6.1.0",
+    "geode": "v6.2.0",
     "gd": {
         "android": "2.2091"
     },
@@ -8,5 +8,5 @@
     "name": "AdaptiveReplayBot",
     "version": "v1.0.0",
     "developer": "AdaptiveBot",
-    "description": "Difficulty-based adaptive Geometry Dash bot."
+    "description": "Adaptive Geometry Dash Auto Bot"
 }
